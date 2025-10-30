@@ -10,7 +10,7 @@ API_URL = "http://localhost:8000/transactions"
 REQUEST_INTERVAL = 10  # segundos entre peticiones
 
 # MongoDB para logs
-MONGO_URI = "mongodb://root:root123@localhost:27018"
+MONGO_URI = "mongodb://root:root123@localhost:27017"
 DB_LOGS = "logs_api"
 COL_LOGS = "logs"
 
@@ -19,7 +19,7 @@ mongo_db = mongo_client[DB_LOGS]
 logs_col = mongo_db[COL_LOGS]
 
 # PostgreSQL para transacciones
-POSTGRES_URI = "postgresql+psycopg2://admin:admin123@localhost:5433/transactions_api"
+POSTGRES_URI = "postgresql+psycopg2://admin:admin123@localhost:5432/transactions_api"
 engine = create_engine(POSTGRES_URI)
 Session = sessionmaker(bind=engine)
 session = Session()
