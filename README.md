@@ -66,13 +66,13 @@ El archivo `docker-compose.yml` levanta los servicios necesarios para ejecutar e
 
 ### Servicios incluidos:
 - **MongoDB** (`mongo:7`)
-  - Puerto local: `27018`
+  - Puerto local: `27017`
   - Usuario: `root`
   - Contraseña: `root123`
   - Base de datos: `logs_api`
 
 - **PostgreSQL** (`postgres:16`)
-  - Puerto local: `5433`
+  - Puerto local: `5432`
   - Usuario: `admin`
   - Contraseña: `admin123`
   - Base de datos: `transactions_api`
